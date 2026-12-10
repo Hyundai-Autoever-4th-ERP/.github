@@ -2,15 +2,17 @@
 
 현대오토에버 모빌리티 SW 스쿨 4차 프로젝트 공통 저장소(`.github`)입니다. 조직 내 모든 저장소에 기본 적용되는 이슈·PR 양식과 커밋 훅, 협업 규칙을 관리합니다.
 
+[통합 Swagger](https://cog-erp.duckdns.org/swagger-ui/index.html) · [API 기본 주소](https://cog-erp.duckdns.org) · [Jenkins](https://cog-jenkins.duckdns.org/) · [개발 환경 구성](https://github.com/Hyundai-Autoever-4th-ERP/infra#개발-환경-아키텍처)
+
 ## 역할 분담
 
 | 영역 | 담당 | 주요 업무 |
 | --- | --- | --- |
 | Sales | 송승현 | 지점 발주 요청, 본사 승인·출고, 지점 도착 확인 API |
-| Procurement | 백상준 | 공급사 관리, 구매 발주, 본사 입고 API |
+| Procurement | 송승현 | 공급사 관리, 구매 발주, 본사 입고 API |
 | User/Auth | 백상준 | 로그인·인증(JWT), 역할·소속 지점 기준 권한 처리 API |
 | Inventory | 차원우 (팀장) | 창고·지점 재고 조회, 재고 차감, 수불 원장 API |
-| Item / 알림 | 송승준 | 부품 마스터·단가 관리 API, 알림 서비스(선택 시) |
+| Item / 알림 | 송승준 | 부품 마스터·단가 관리 API, 직원 인앱 알림 및 내부 이벤트 접수 API |
 | 인프라 | 송승준 | Docker Compose, API Gateway, CI/CD |
 | 프론트엔드 | 우희정 (PM) | 초기 공통 세팅(레이아웃·사이드바·라우터·Axios) 및 웹 화면 개발 |
 
