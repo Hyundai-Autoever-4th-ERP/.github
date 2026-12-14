@@ -4,6 +4,8 @@
 
 [통합 Swagger](https://cog-erp.duckdns.org/swagger-ui/index.html) · [API 기본 주소](https://cog-erp.duckdns.org) · [Jenkins](https://cog-jenkins.duckdns.org/) · [개발 환경 구성](https://github.com/Hyundai-Autoever-4th-ERP/infra#개발-환경-아키텍처)
 
+도메인별 개발 내용은 각 저장소의 `develop`에서 확인한다. 개발 서버의 제공 범위는 통합 Swagger에서 확인한다. 배포가 끊기면 [Jenkins 복구 절차](https://github.com/Hyundai-Autoever-4th-ERP/infra/wiki/jenkins-deployment-recovery)에 따라 기존 명령 결과부터 확인한다.
+
 ## 역할 분담
 
 | 영역 | 담당 | 주요 업무 |
